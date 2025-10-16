@@ -1,0 +1,16 @@
+{
+  "name": "hello-world-particles",
+  "version": "1.0.0",
+  "description": "Interactive particle Hello World animation",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["particles", "animation", "hello-world"],
+  "author": "006lp",
+  "license": "AGPL-3.0-only",
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
